@@ -10,15 +10,7 @@
 <atom:link href="https://www.benjamin-meyer.net/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.6.40</generator>
-<lastBuildDate>Thu, 22 Oct 2026 08:00:00 GMT</lastBuildDate>
-<item>
-  <title></title>
-  <link>https://www.benjamin-meyer.net/blog/posts/welcome/</link>
-  <description><![CDATA[ undefined ]]></description>
-  <category>meta</category>
-  <guid>https://www.benjamin-meyer.net/blog/posts/welcome/</guid>
-  <pubDate>Thu, 22 Oct 2026 08:00:00 GMT</pubDate>
-</item>
+<lastBuildDate>Tue, 20 Oct 2026 08:00:00 GMT</lastBuildDate>
 <item>
   <title>Example Post One: Lorem Ipsum</title>
   <dc:creator>Benjamin Meyer</dc:creator>
