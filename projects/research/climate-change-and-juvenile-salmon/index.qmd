@@ -1,7 +1,7 @@
 ---
 title: "Climate Change and Juvenile Salmon Habitat in the Kenai River Watershed"
 author: "Benjamin Meyer"
-date: 2024-12-31
+date: 2026-11-14
 categories: [Salmon Habitat, Academic, Kenai]
 image: featured.JPG
 aliases:
@@ -16,6 +16,8 @@ I've been involved with several projects that have begun to tackle these questio
 
 The work spans specialties as diverse as examining fish stomach samples under a microscope to interpreting infrared remote sensing imagery, but share in common a combination of fieldwork alongside modeling efforts to understand changes at the landscape scale.
 
+------------------------------------------------------------------------
+
 ### University of Alaska Fairbanks M.S. Thesis & Manuscripts (2020)
 
 My M.S. thesis at University of Alaska Fairbanks focused on juvenile salmon growth and diet in the Kenai River watershed in the context of climate change. We found that juvenile Chinook and Coho salmon in warmer, low-elevation streams may see decreased peak summer growth rates as air temperatures increase, whereas juvenile salmon in cooler, higher elevation streams may see a smaller magnitude of change. We also found that managing for healthy riparian habitats helps support the kinds of insects that juvenile coho salmon rely on for food.
@@ -28,7 +30,15 @@ My M.S. thesis at University of Alaska Fairbanks focused on juvenile salmon grow
 
 - Journal of Freshwater Ecology ([Grunblatt et al. 2019](https://www.tandfonline.com/doi/full/10.1080/02705060.2019.1642243))
 
+- Story in the Peninsula Clarion ([Scientific collaboration connects humans, salmon on the Kenai](https://www.peninsulaclarion.com/2016/05/15/scientific-collaboration-connects-humans-salmon-on-the-kenai/), May 16, 2016)
+
+![](featured1.JPG){width="700"}
+
+------------------------------------------------------------------------
+
 ### USGS Beaver Creek Flow and Temperature Research (2024)
+
+![](images/SCREEN~1.PNG){fig-align="center" width="309"}
 
 At Kenai Watershed Forum, I worked with collaborators from the U.S. Geological Survey to ask "What's in the Crystal Ball?" for Beaver Creek, a low-elevation, low-gradient tributary of the Kenai River. Beaver Creek is a uniquely interesting local model to tackle questions of freshwater fish habitat in the face of climate and landscape change, because major streamside groundwater wells there serve as the source of drinking water for the City of Kenai. Given the issues of water scarcity facing much of the western United States, we wondered: what could future temperature and flow conditions look like for wild salmon populations here? Will this continue to be a source of drinking water for a growing community?
 
@@ -42,8 +52,16 @@ The work again highlights the value of managing for intact riparian areas. As mu
 
 - USGS Report ([Leaf et al. 2024](https://pubs.usgs.gov/publication/sir20245126/full))
 
+------------------------------------------------------------------------
+
 ### Thermal Imagery and Cold-Water Stepping-Stones (2021)
 
 ![Image of cold-water tributary flowing in to Beaver Creek near Kenai, Alaska](images/clipboard-4091995315.png)
 
-As part of the Mountains to Sea project, Kenai Watershed Forum worked with Cook Inletkeeper and Kachemak Heritage Land trust to identify and steward cold-water seeps in tributaries of the central Kenai Peninsula. Our goal was to identify all major cold-water anomalies in the lower reaches of Beaver Creek, Funny River, Moose River, and Crooked Creek; then use that information to guide conservation priorities. We sent mailers to over sixty property owners whose lands were home such water features. Read more about this work at <https://kenai-watershed-forum.github.io/kenai_thermal_imagery/> and other similar work on cold-water refugia in the Deshka River at <https://inletkeeper.org/our-work/habitat/salmon-science/>.
+As part of the Mountains to Sea project, Kenai Watershed Forum worked with Cook Inletkeeper and Kachemak Heritage Land trust to identify and steward cold-water seeps in tributaries of the central Kenai Peninsula. Our goal was to identify all major cold-water anomalies in the lower reaches of Beaver Creek, Funny River, Moose River, and Crooked Creek; then use that information to guide conservation priorities. We sent mailers to over sixty property owners whose lands were home such cold-water seeps and springs.
+
+- Read more about this work at <https://kenai-watershed-forum.github.io/kenai_thermal_imagery/>
+
+- Read about other similar work on cold-water refugia in the Deshka River at <https://inletkeeper.org/our-work/habitat/salmon-science/>
+
+- Listen to our read about our work on KDLL Public Radio ([As local streams warm, cold water inputs could be crucial for salmon, August 25, 2021](https://www.kdll.org/local-news/2021-08-25/as-local-streams-warm-cold-water-inputs-could-be-crucial-for-salmon#stream/0))
