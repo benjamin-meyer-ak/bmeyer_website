@@ -10,11 +10,13 @@ aliases:
 
 ![Upper Russian River](featured.JPG)
 
-As the climate warms in Alaska, most stream and lake temperatures will also warm. Warmer waters affect how juvenile salmon grow and live, but not all changes are made equal. Will wild salmon be able to handle the kinds of sweeping environmental changes that are coming in the next century? What kind of management actions should we promote in the face of these changes?
+As the climate warms in Alaska, most stream and lake temperatures will also warm. Warmer waters affect how juvenile salmon grow and live, but not all changes are made equal.
+
+Will wild salmon be able to handle the kinds of sweeping environmental changes that are coming in the next century? What kind of management actions should we promote in the face of these changes?
 
 I've been involved with several projects that have begun to tackle these questions.
 
-The work spans specialties as diverse as examining fish stomach samples under a microscope to interpreting infrared remote sensing imagery, but share in common a combination of fieldwork alongside modeling efforts to understand changes at the landscape scale.
+The work spans specialties from examining fish stomach samples under a microscope to interpreting infrared remote sensing imagery. All share in common a combination of fieldwork alongside modeling efforts to understand changes at the landscape scale.
 
 ------------------------------------------------------------------------
 
@@ -51,6 +53,7 @@ The work again highlights the value of managing for intact riparian areas. As mu
 #### Publications
 
 - USGS Report ([Leaf et al. 2024](https://pubs.usgs.gov/publication/sir20245126/full))
+- USGS Project Spotlight ([Climate Adaptation Science Centers blog May 23, 2025](https://www.usgs.gov/programs/climate-adaptation-science-centers/news/project-spotlight-usgs-scientists-work-kenai))
 
 ------------------------------------------------------------------------
 
