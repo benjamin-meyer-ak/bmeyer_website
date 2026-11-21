@@ -55,3 +55,4 @@ format:
   html:
     theme: cosmo
     toc: false
+    include-after-body: _includes/newsletter-popup.html
