@@ -1,5 +1,8 @@
 ---
 title: "Benjamin Meyer"
+format:
+  html:
+    include-after-body: salmon.html
 about:
   template: jolla
   image: images/avatar.jpg

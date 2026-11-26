@@ -1,0 +1,93 @@
+<style>
+  #wandering-salmon {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 168px;
+    height: 60px;
+    pointer-events: none; /* Never blocks clicks on links or text */
+    z-index: 9999;
+    will-change: transform;
+  }
+
+  #wandering-salmon img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    animation: salmon-sway 0.5s ease-in-out infinite alternate;
+  }
+
+  @keyframes salmon-sway {
+    from { transform: rotate(-3deg); }
+    to   { transform: rotate(3deg); }
+  }
+
+  /* Respect OS accessibility settings */
+  @media (prefers-reduced-motion: reduce) {
+    #wandering-salmon { display: none; }
+  }
+</style>
+
+<div id="wandering-salmon" aria-hidden="true">
+  <img src="images/coho-parr.svg" alt="" />
+</div>
+
+<script>
+  (() => {
+    const fish = document.getElementById("wandering-salmon");
+    if (!fish || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let x = window.innerWidth * 0.2;
+    let y = window.innerHeight * 0.3;
+    let angle = 0.2;
+    let wander = 0;
+    let target = null;
+    let targetTimer = 0;
+    const baseSpeed = 1.1;
+    // Set to false if the artwork faces left
+    const facesRight = true;
+
+    // Swim toward page clicks like checking out fish food
+    window.addEventListener("click", (e) => {
+      target = { x: e.clientX - 84, y: e.clientY - 30 };
+      targetTimer = 150; // frames (~2.5s)
+    });
+
+    function swim() {
+      const margin = 140;
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+
+      if (target && targetTimer > 0) {
+        const desired = Math.atan2(target.y - y, target.x - x);
+        const diff = Math.atan2(Math.sin(desired - angle), Math.cos(desired - angle));
+        angle += diff * 0.06;
+        targetTimer--;
+      } else {
+        // Gentle organic wandering
+        wander += (Math.random() - 0.5) * 0.08;
+        wander = Math.max(-0.04, Math.min(0.04, wander));
+        angle += wander;
+
+        // Smoothly steer back inward near viewport edges
+        if (x < margin || x > w - margin || y < margin || y > h - margin) {
+          const toCenter = Math.atan2(h / 2 - y, w / 2 - x);
+          const diff = Math.atan2(Math.sin(toCenter - angle), Math.cos(toCenter - angle));
+          angle += diff * 0.04;
+        }
+      }
+
+      const speed = targetTimer > 0 ? baseSpeed * 1.6 : baseSpeed;
+      x += Math.cos(angle) * speed;
+      y += Math.sin(angle) * speed;
+
+      // Flip vertically when swimming left so the salmon isn't belly-up
+      const flipY = (Math.cos(angle) < 0) === facesRight ? -1 : 1;
+      fish.style.transform = `translate3d(${x}px, ${y}px, 0) rotate(${facesRight ? angle : angle + Math.PI}rad) scaleY(${flipY})`;
+
+      requestAnimationFrame(swim);
+    }
+
+    requestAnimationFrame(swim);
+  })();
+</script>
