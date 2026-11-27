@@ -217,6 +217,92 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<style>
+
+#nl-popup { position: fixed; inset: 0; z-index: 2000; display: none; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.5); }
+
+#nl-popup.nl-open { display: flex; }
+
+#nl-popup .nl-dialog { position: relative; background: #fff; width: min(440px, 92vw); max-height: 92vh; overflow: auto; border-radius: 4px; padding: 2.25rem 1.25rem 1rem; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3); }
+
+#nl-popup .nl-close { position: absolute; top: 0.4rem; right: 0.8rem; border: 0; background: none; font-size: 1.8rem; line-height: 1; cursor: pointer; color: #555; }
+
+#nl-popup h2 { font-size: 1.5rem; text-align: center; margin: 0 0 0.5rem; border: 0; }
+
+#nl-popup p { text-align: center; margin: 0 0 0.5rem; }
+
+#nl-popup iframe { display: block; width: 100%; height: 340px; border: 0; }
+
+</style>
+
+<div id="nl-popup" role="dialog" aria-modal="true" aria-labelledby="nl-title" aria-hidden="true">
+
+  <div class="nl-dialog">
+
+    <button type="button" class="nl-close" aria-label="Close">×</button>
+
+    <h2 id="nl-title">Stay in the loop</h2>
+
+    <p>Sign up for occasional updates on watershed science, new adventures, and more (2-4 emails per year).</p>
+
+    <iframe data-src="https://65b8821f.sibforms.com/v2/serve/MUIFAKe866b1CBx1-oiTIMJf1ehz15oLiaYBaiRqEWUqyob5A5B2PfxOg0PEPAkDVRM2AGHVH94Gb9V_qWiAhjq5vw6qBuG_QIAY2N0FSwf3SlDNPH0RJI51gjs4PgC_pUfhH4deaaFX-ir3YWzNQRX3RUOBLnInyhXRWf2ZKh2ybNdPKIYHNuxkGva5acbAlmZwxaxPcR9CWWDERA==" title="Subscribe by email" allowfullscreen=""></iframe>
+
+  </div>
+
+</div>
+
+<script>
+
+(function () {
+
+  var KEY = "nl-popup-dismissed", DAYS = 30, DELAY_MS = 5000;
+
+  var popup = document.getElementById("nl-popup");
+
+  if (!popup) return;
+
+  try {
+
+    var t = parseInt(localStorage.getItem(KEY), 10);
+
+    if (t && Date.now() - t < DAYS * 864e5) return;
+
+  } catch (e) {}
+
+  function close() {
+
+    popup.classList.remove("nl-open");
+
+    popup.setAttribute("aria-hidden", "true");
+
+    try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+
+  }
+
+  function open() {
+
+    var f = popup.querySelector("iframe");
+
+    if (!f.src) f.src = f.getAttribute("data-src");
+
+    popup.classList.add("nl-open");
+
+    popup.setAttribute("aria-hidden", "false");
+
+  }
+
+  popup.querySelector(".nl-close").addEventListener("click", close);
+
+  popup.addEventListener("click", function (e) { if (e.target === popup) close(); });
+
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+
+  setTimeout(open, DELAY_MS);
+
+})();
+
+</script>
+
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

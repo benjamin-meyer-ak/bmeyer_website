@@ -1,5 +1,6 @@
 ---
 title: "Research News with Kenai Watershed Forum"
+description: "Find more of my writing about research projects at www.kenaiwatershed.org"
 author: "Benjamin Meyer"
 date: 2026-11-14
 categories: [Salmon Habitat, Kenai Watershed Forum]
@@ -8,13 +9,15 @@ aliases:
   - /project/water-research-news-kwf/
 ---
 
+Find more of my writing at www.kenaiwatershed.org!
+
 I contribute writing to two outlets on the Kenai Watershed Forum website:
 
 [**Kenai Watershed Forum Research News**](https://www.kenaiwatershed.org/about-kwf/news-media/)
 
 [![](images/clipboard-3172385540.png){width="639"}](https://www.kenaiwatershed.org/about-kwf/news-media/)
 
-I maintain the "news" blog at [**Kenai Watershed Forum's**](https://www.kenaiwatershed.org/about-kwf/news-media/)website. You can find posts dating back to 2022 ranging from full-on research project manifestos to summer intern highlights. Just about everything here has been either composed or edited by myself. A few posts I'll highlight include
+I maintain the "news" blog at [**Kenai Watershed Forum's**](https://www.kenaiwatershed.org/about-kwf/news-media/) website. You can find posts dating back to 2022 ranging from full-on research project manifestos to summer intern highlights. Most content here has been either composed or edited by myself. A few posts I'll highlight include
 
 <https://www.kenaiwatershed.org/news-media/impervious-surface-kenai-river/>
 
@@ -29,3 +32,7 @@ I maintain the "news" blog at [**Kenai Watershed Forum's**](https://www.kenaiwat
 [**Kenai Watershed Forum Newsletter**](https://www.kenaiwatershed.org/newsletter/)
 
 [![](images/clipboard-2205844000.png){fig-align="center" width="302"}](https://www.kenaiwatershed.org/newsletter/)
+
+Kenai Watershed Forum has a semi-regular newsletter, which you can [sign up](https://www.kenaiwatershed.org/newsletter/) for the website. I've contributed regularly since 2020. You can find all of the archives linked going back to when the organizations was founded in 1997 at the above link.
+
+I'm especially proud of having digitized twenty years worth of paper newsletters that you can also now access at the above link, and also archived a copy of each in the [Soldotna Public Library](https://anch.ent.sirsi.net/client/en_US/soldotna/search/detailnonmodal/ent:$002f$002fSD_ILS$002f0$002fSD_ILS:6462083/ada?qu=kenai+watershed+forum&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A6462083%7EILS%7E6&h=8)!

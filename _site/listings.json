@@ -1,10 +1,28 @@
 [
   {
-    "listing": "/talks.html",
+    "listing": "/projects/research/index.html",
     "items": [
-      "/talks/unmapped-salmon-habitat/index.html",
-      "/talks/krga-salmon-lifecycle/index.html",
-      "/talks/hows-the-water/index.html"
+      "/projects/research/freshwater-fish-habitat-mapping/index.html",
+      "/projects/research/climate-change-and-juvenile-salmon/index.html",
+      "/projects/research/kwf-news/index.html"
+    ]
+  },
+  {
+    "listing": "/projects/other/index.html",
+    "items": [
+      "/projects/other/business-is-blowing-up-for-uaf-s-balloon-guy/index.html",
+      "/projects/other/giant-cabbage-limerick-contest/index.html",
+      "/projects/other/the-spruce-tip/index.html",
+      "/projects/other/wild-salmon-twitter-bot/index.html"
+    ]
+  },
+  {
+    "listing": "/blog/index.html",
+    "items": [
+      "/blog/posts/example-post-one/index.html",
+      "/blog/posts/example-post-two/index.html",
+      "/blog/posts/example-post-three/index.html",
+      "/blog/posts/a-visit-to-skilak-glacier/index.html"
     ]
   },
   {
@@ -23,30 +41,11 @@
     ]
   },
   {
-    "listing": "/blog/index.html",
+    "listing": "/talks.html",
     "items": [
-      "/blog/posts/example-post-one/index.html",
-      "/blog/posts/example-post-two/index.html",
-      "/blog/posts/example-post-three/index.html",
-      "/blog/posts/a-visit-to-skilak-glacier/index.html"
-    ]
-  },
-  {
-    "listing": "/projects/other/index.html",
-    "items": [
-      "/projects/other/giant-cabbage-limerick-contest/index.html",
-      "/projects/other/the-spruce-tip/index.html",
-      "/projects/other/wild-salmon-twitter-bot/index.html",
-      "/projects/other/business-is-blowing-up-for-uaf-s-balloon-guy/index.html"
-    ]
-  },
-  {
-    "listing": "/projects/research/index.html",
-    "items": [
-      "/projects/research/freshwater-fish-habitat-mapping/index.html",
-      "/projects/research/climate-change-and-juvenile-salmon/index.html",
-      "/projects/research/kwf-news/index.html",
-      "/projects/research/chena-juv-salmon-wildfire/index.html"
+      "/talks/unmapped-salmon-habitat/index.html",
+      "/talks/krga-salmon-lifecycle/index.html",
+      "/talks/hows-the-water/index.html"
     ]
   }
 ]

@@ -1,5 +1,6 @@
 ---
 title: "How do wildfires affect juvenile salmon growth and diet?"
+draft: true 
 author: "Benjamin Meyer"
 date: 2021-11-22
 categories: [Salmon Habitat, Alaska EPSCoR]

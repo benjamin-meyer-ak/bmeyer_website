@@ -1,5 +1,6 @@
 ---
 title: "Wild Salmon Twitter Bot"
+description: "Wild salmon are splish-splashin’ party animals that will outlast us. #wildsalmon"
 author: "Benjamin Meyer"
 date: 2022-03-06
 categories: [Science Outreach, Salmon Habitat]
@@ -8,11 +9,13 @@ aliases:
   - /other/wild-salmon-twitter-bot/
 ---
 
-*Art by Alex Testere*
+*Art by [Alex Testere](https://www.alextestere.com/)*
 
-In spring 2017 I found myself distracted one afternoon by all the news about bots on social media and their reported ability to influence political outcomes. There appeared to not yet be such a bot promoting all that wild salmon give to our world, so I made one. 
+In spring 2017 I found myself distracted one afternoon by all the news about bots on social media and their reported ability to influence political outcomes. There appeared to not yet be such a bot promoting all that wild salmon give to our world, so I made one.
 
-As of March 2022 the Twitter account `@wildsalmonbot` has tweeted 3,642 silly, non-sensical, and/or profound mad-libs style statements about wild salmon. The most popular tweet so far was on December 21, 2021:
+As of November 2022, the Twitter account `@wildsalmonbot` had tweeted 4,141 silly, non-sensical, and/or profound mad-libs style statements about wild salmon.
+
+The most popular tweet so far was on December 21, 2021:
 
 *"Wild salmon are splish-splashin' party animals that will outlast us. #wildsalmon."*
 

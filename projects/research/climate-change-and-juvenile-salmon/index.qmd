@@ -2,7 +2,7 @@
 title: "Climate Change and Juvenile Salmon Habitat in the Kenai River Watershed"
 author: "Benjamin Meyer"
 date: 2026-11-14
-categories: [Salmon Habitat, Academic, Kenai]
+categories: [Salmon Habitat, Academic, Kenai, Kenai Watershed Forum]
 image: featured.JPG
 aliases:
   - /project/climate-change-and-juvenile-salmon/
