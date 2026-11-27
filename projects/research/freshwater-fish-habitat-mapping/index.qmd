@@ -11,6 +11,9 @@ editor:
     wrap: 72
 ---
 
+[![*Click to Watch on
+YouTube*](video_thumbnail.jpg){fig-alt="YouTube video thumbnail"}](https://www.youtube.com/watch?v=_GijJuFTqN8)
+
 In summer 2021, we received a call to my office at [Kenai Watershed
 Forum](https://www.kenaiwatershed.org/) regarding a nearby salmon stream
 that had just been fully excavated by a new landowner. We were invited
@@ -30,15 +33,16 @@ back together again?
 [*Read more on KDLL.org: "Agencies seek restoration for EPA violations,
 salmon habitat damage at Soldotna
 property"*](https://www.kdll.org/local-news/2024-02-14/agencies-seek-restoration-for-epa-violations-salmon-habitat-damage-at-soldotna-property)
+*(February 14, 2024)*
 
 A years-long series of consternations between agencies and the land
 owner ensued, ultimately falling to small but dedicated crew to install
 a series of miniature "Beaver Dam Analogues" in 2025 to help allow
 nature to restore what was lost. Thanks to restoration efforts, the
-future of salmon habitat for this stream is looking brighter.
+future of this stream is looking brighter.
 
 But rather than offer reassurance, this experience suggested that the
-issue must exist at much larger scale. What was there to prevent these
+issue exists at much larger scale. What was there to prevent these
 events repeating themselves thousands of times across Alaska over future
 decades? How many more miles of salmon stream had already been plowed up
 while we tried to fix this one? Was there a way that this event could
@@ -94,16 +98,43 @@ in support in the Anchorage Daily news.
 The public-facing elements of this campaign mostly devolved in to
 millions of dollars of inane
 [advertisements](https://www.youtube.com/watch?v=vyqr43RjTuo) portraying
-"environmentalists" polarized against "development." My own personal
-highlight was having a "Stand for Alaska" (the opposition campaign which
-outspent by a margin of 6:1) publicist threatening in a late night email
-to "destroy my career" for having dared to invite one of their
-representatives to speak at a public forum on campus.
+"environmentalists" polarized against "development" and vice versa. The
+"Stand for Alaska" opposition campaign, composed largely of an
+industrial coalition, outspent their opponents by a margin of 6:1.
 
-The campaign failed by a margin of 62% (No) to 38% (Yes),
+The campaign failed by a margin of 62% (No) to 38% (Yes), suggesting
+that a) money remains an effective means to influence politics and b)
+the proposed initiative may have been overly ambitious.
 
 Had the initiative passed, fish habitat managers would have had a lot of
 work drop on their desks.
+
+Yet even if it had, the question remains: if the stream did not exist on
+any map in the first place, is it in a kind of "black hole" when it
+comes to management? Could the Soldotna Creek violation incident have
+been avoided with better maps?
+
+From 2021-2025 we continued the work of improving the local anadromous
+waters catalog, mapping nearly twenty-five miles of salmon stream within
+a half-hour drive of our office.
+
+[*Read more on KDLL.org: Stream by stream, volunteers map the Kenai
+Peninsula's anadromous
+waters*](https://alaskapublic.org/news/2022-09-07/stream-by-stream-volunteers-map-the-kenai-peninsulas-anadromous-waters)
+*(September 7, 2022)*
+
+[*Read more on KDLL.org: ‘They don’t necessarily look like salmon
+habitat’; Kenai Watershed Forum maps the Peninsula’s anadromous
+waters*](https://www.kdll.org/local-news/2023-09-18/they-dont-necessarily-look-like-a-salmon-habitat-kenai-watershed-forum-maps-the-peninsulas-anadromous-waters)
+*(September 18, 2023)*
+
+[*Listen on KDLL.org: The Kenai Conversation, Mapping Anadromous
+Waters*](https://www.kdll.org/podcast/kenai-conversation/2023-11-15/kenai-conversation-mapping-anadromous-waters)
+*(November 15, 2023)*
+
+![](2021_2024-Nominations-Graphic.jpg)
+
+![](Kenai-anadromous-waters-outreach-graphic-2021-2024-results.jpg)
 
 Maps of fish habitat and riparian floodplains are used widely in
 infrastructure planning for roads, mines, and land development, but in
