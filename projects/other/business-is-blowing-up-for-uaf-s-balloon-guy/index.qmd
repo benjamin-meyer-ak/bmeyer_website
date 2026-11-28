@@ -4,12 +4,12 @@ description: "Being a balloon artist is like having a superpower: the ability to
 author: "Benjamin Meyer"
 date: 2026-11-27
 categories: [Science Outreach]
-image: featured.jpg
+image: featured.JPEG
 aliases:
   - /other/business-is-blowing-up-for-uaf-s-balloon-guy/
 ---
 
-*Photo credit: JR Ancheta*
+![*Photo credit: JR Ancheta*](unicorn.jpg){fig-align="center"}
 
 From 2014 to 2020 I worked as my alter ego, [Ben The Balloon Guy](https://www.facebook.com/bentheballoonguy), creating balloon art at over 150 events around Alaska as well as in my travels. I've worked at six year olds' birthday parties to sixty year olds' retirement parties and everything in between.
 
@@ -33,10 +33,12 @@ The pandemic hit in spring 2020, and the calls mostly stopped coming. I was read
 
 The many other balloon artists I've known and worked with have been some of the most interesting and odd folks I've ever come to know. Addi Somekh's talk ["Balloon Art and Mysterious Nature of Joy"](https://www.youtube.com/watch?v=Pzo-tA_Oloc) does a great job of sharing the reasons I have loved and pursued the craft.
 
-The thing about balloons that they're ephemeral, they're temporary, they're disposable. You can use them to create magic for a moment, and that moment can last forever. But everything it took to produce that magic is not ephemeral. Yet, I don't believe that waste from balloons, or even similarly maligned ephemeral objects like disposable straws are actually the most concerning of environmental woes in our world.
+The thing about balloons that they're ephemeral, they're temporary, they're disposable. You can use them to create magic for a moment, and that moment can last forever. But everything it took to produce that magic is not ephemeral. Yet, I don't believe that waste from balloons, or even similarly maligned ephemeral objects like disposable straws, are actually the most concerning of environmental woes in our world.
 
 Even aside from material concerns, I've wrestled with whether or not I am still inspired to be "The Balloon Guy." I've wondered if the medium itself sets an undesirable example of how to have fun and bring joy, wherein a practiced specialist hands out a shiny object that will become trash by the next morning.
 
 I still have about 10,000 balloons packed away in my garage and still break them out for the occasional special event. I've limited the kinds of gigs that I say "Yes" to these days, which are are generally either community-focused or for a small group of friends and family.
 
-I miss certain parts of being Ben The Balloon Guy more often. I feel like he's still there but possibly searching for another medium to focus on. Flea circuses maybe? For now, convince me that you have a special event - maybe a fundraiser, for example, and that my creations won't end up accidentally adrift choking a seagull, and I'll consider donning my alter ego again.
+I miss certain parts of being Ben The Balloon Guy more often. I feel like he's still there but possibly searching for another medium to focus on. Flea circuses, maybe?
+
+For now, convince me that you have a special event - maybe a fundraiser, for example, and that my creations won't end up accidentally adrift choking a seagull, and I'll consider donning my alter ego again.
