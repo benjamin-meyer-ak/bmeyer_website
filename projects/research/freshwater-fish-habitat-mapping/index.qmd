@@ -17,12 +17,12 @@ width="465"}](https://vibrantalaska.com/)
 
 In summer 2021, we received a call to my office at [Kenai Watershed
 Forum](https://www.kenaiwatershed.org/) regarding a nearby salmon stream
-that had just been fully excavated by a new landowner. We were invited
-to assist agency officials in examining if fish habitat may have been
+that had just been excavated by a new landowner. We were invited to
+assist agency staff in examining if fish habitat may have been
 disturbed, and arrived on site later the next day to find an acres-wide
 post-apocalyptic mud pit with a slow chocolatey riffle trickling through
-the middle. The banks were stripped of all vegetation, and the half-mile
-channel straightened like a rail.
+the middle. The banks were stripped of all vegetation, and the
+quarter-mile channel straightened like a rail.
 
 A few minnow traps soon revealed that gobs of juvenile coho salmon and
 Dolly Varden still lingered amidst the destruction. But the habitat that
@@ -55,7 +55,7 @@ And, if Alaskans are a people with wild salmon centered in our culture,
 economy, and ecosystem as we claim (see [here](https://salmonlife.org/),
 [here](https://www.adfg.alaska.gov/static/home/library/pdfs/ak_wild_salmon.pdf),
 and [here](https://www.akhf.org/programs/alaska-salmon-fellows)), what
-does it mean that we don't know how to take care of own backyard?
+does it mean that we may not know how to take care of own backyard?
 
 ![](alexa-980x735.jpg){fig-align="center" width="800"}
 
@@ -69,12 +69,12 @@ Catalog](https://experience.arcgis.com/experience/1387b2498b2a45c58af7c8bee24d3d
 nor the USGS [National Hydrography
 Database](https://www.usgs.gov/national-hydrography/national-hydrography-dataset).
 
-If this stream *had* existed on any maps, was there theoretically a
+And: if this stream *had* existed on any maps, was there theoretically a
 process by which the property owner would have been directed/required to
 follow appropriate laws and regulations as part of their plans?
 
-Many questions swirled, and a memory of dense text from a failed
-statewide ballot initiative in 2018 resurfaced:
+Many questions swirled. A memory of dense text from a failed statewide
+ballot initiative in 2018 resurfaced:
 
 *"In the absence of a specification \[...\] or a site-specific
 determination by the department \[Alaska Department of Fish and Game\]
@@ -86,10 +86,10 @@ it is connected to anadromous waters \[...\] or connected to marine
 waters."*
 
 The above text is from 2018's Ballot Measure 1, also known as the "Stand
-for Salmon" state wide initiative. Translated to English, its says, "We
-shall assume that all bodies of water are salmon habitat unless we have
-clear evidence that shows otherwise." (Text inside the square brackets
-are my edits).
+for Salmon" state wide initiative. (Text inside the square brackets are
+my edits). Translated to English, its says, "We shall assume that all
+rivers, streams, and lakes are salmon habitat unless we have clear
+evidence that shows otherwise."
 
 [*Read more about the 2018 "Stand for Salmon" ballot initiative on
 Ballotopedia.org*](https://ballotpedia.org/Alaska_Ballot_Measure_1,_Salmon_Habitat_Protections_and_Permits_Initiative_(2018))
@@ -97,11 +97,11 @@ Ballotopedia.org*](https://ballotpedia.org/Alaska_Ballot_Measure_1,_Salmon_Habit
 [*Read the full text of the proposed
 initiative*](ballot_measure_1_alaska_2018.pdf){target="_blank"}
 
-The initiative was meant to proactively address a broad constellation of
+The initiative was meant to proactively address a constellation of
 Alaskan salmon habitat management issues from permitting structure to
 mitigation requirements and much more. I wrote an [opinion
 piece](https://www.adn.com/opinions/2017/11/02/lets-do-better-than-the-rest-of-the-world-stand-for-salmon/)
-in support in the Anchorage Daily news.
+at the time in support in the Anchorage Daily news.
 
 The public-facing elements of this campaign mostly devolved in to
 millions of dollars of inane
@@ -115,16 +115,18 @@ suggesting that a) money remains an effective means to influence
 politics, and b) the proposed initiative may have been overly ambitious.
 
 Had the initiative passed, fish habitat managers would have had a lot of
-work drop on their desks. Yet even if it had, the question remains: if
-the stream did not exist on any map in the first place, is it in a kind
-of "black hole" when it comes to management? How would managers actually
-implement the "assumption of anadromous waters" element of the
-initiative? Could the Soldotna Creek violation incident have been
-avoided with better maps?
+work drop on their desks. Yet even if it had, questions remained: if the
+anonymous Soldotna Creek tributary did not exist on any map in the first
+place, would it still be in a kind of "black hole" when it comes to
+management? How would managers actually implement the "assumption of
+anadromous waters" element of the initiative? What standards would apply
+as "clear evidence" that waters were *not* anadromous? Could the
+Soldotna Creek violation incident have been avoided with better maps?
 
-From 2021-2024 we continued the work of improving the local anadromous
-waters catalog, mapping nearly twenty-five miles of salmon stream within
-a half-hour drive of our office.
+From 2021-2024, in work with at Kenai Watershed Forum we continued
+improving the local anadromous waters catalog, mapping nearly
+twenty-five miles of salmon stream within a half-hour drive of our
+office.
 
 [*Read more on KDLL.org: Stream by stream, volunteers map the Kenai
 Peninsula's anadromous
@@ -140,8 +142,8 @@ waters*](https://www.kdll.org/local-news/2023-09-18/they-dont-necessarily-look-l
 Waters*](https://www.kdll.org/podcast/kenai-conversation/2023-11-15/kenai-conversation-mapping-anadromous-waters)
 *(November 15, 2023)*
 
-[![From
-www.kenaiwatershed.org](2021_2024-Nominations-Graphic.jpg){fig-align="center"
+[![*From
+www.kenaiwatershed.org*](2021_2024-Nominations-Graphic.jpg){fig-align="center"
 width="777"}](https://www.kenaiwatershed.org/news-media/new-documented-local-salmon-habitat/)
 
 Exploring the nooks and crannies of such a productive "[backyard
@@ -167,8 +169,8 @@ Kenai Peninsula
 Borough*](https://www.kenaiwatershed.org/news-media/fish-habitat-mapping-2025/)
 (September 5, 2025)
 
-[*Watch: Here Be Dragons: At the Edge of Mapping Freshwater Fish Habitat
-in Alaska*](https://www.youtube.com/watch?v=_GijJuFTqN8) (November 19,
+[Watch: Here Be Dragons: At the Edge of Mapping Freshwater Fish Habitat
+in Alaska](https://www.youtube.com/watch?v=6hyWnqs5xX0) (November 19,
 2026)
 
 [![Click to Watch on YouTube. Access slides
@@ -177,11 +179,12 @@ fig-alt="YouTube video thumbnail"
 fig-align="center"}](https://www.youtube.com/watch?v=_GijJuFTqN8)
 
 Will we ever see a day that a "modeled" habitat map of anadromous
-habitat will be good enough to use for management purposes? Are there
-compelling reasons to work towards such a goal?
+habitat in Alaska will be good enough to use for management purposes?
+Are there compelling reasons to work towards such a goal?
 
 Rarely have I found myself in the middle of research where the
-management application is so clearly defined.
+management application is so clearly defined, and its an exciting place
+to be.
 
 Like Edison's lab testing materials for years until finally one day a
 reliable filament lit up inside the bulb - some day when we have enough
